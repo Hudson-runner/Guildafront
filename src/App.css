@@ -1,0 +1,225 @@
+.App {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #f8f8f8; /* Light background for the app */
+  min-height: 100vh;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+nav li {
+  margin: 0 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #646cff;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Forms */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+form input[type="text"],
+form select {
+  padding: 0.5em 1em;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+form button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover:not(:disabled) {
+  background-color: #535bf2;
+}
+
+form button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+
+/* Player and Mission List */
+.player-list,
+.mission-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Player Card */
+.player-card,
+.mission-card {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease-in-out;
+}
+
+.player-card:hover,
+.mission-card:hover {
+  transform: translateY(-5px);
+}
+
+.player-card h3,
+.mission-card h3 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.player-card p,
+.mission-card p {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 1rem;
+}
+
+.player-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block; /* Make the whole card linkable */
+  padding-bottom: 1rem; /* Space for buttons */
+}
+
+.player-actions,
+.mission-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.player-actions button,
+.mission-actions button {
+  padding: 0.4em 0.8em;
+  font-size: 0.8em;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.edit-button {
+  background-color: #ffc107; /* Amber */
+}
+
+.edit-button:hover {
+  background-color: #e0a800;
+}
+
+.delete-button {
+  background-color: #dc3545; /* Red */
+}
+
+.delete-button:hover {
+  background-color: #c82333;
+}
+
+.start-button {
+  background-color: #007bff; /* Blue */
+}
+
+.start-button:hover {
+  background-color: #0056b3;
+}
+
+.complete-button {
+  background-color: #28a745; /* Green */
+}
+
+.complete-button:hover {
+  background-color: #218838;
+}
+
+/* Error messages */
+.error-message {
+  color: red;
+  margin-top: 1rem;
+}
+
+/* Player Edit Form Styles */
+.player-card.editing {
+  background-color: #fffbef; /* Light yellow background when editing */
+  border-color: #ffc107;
+}
+
+.player-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-edit-form input {
+  width: 100%;
+  padding: 0.5em 1em;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+.save-button,
+.cancel-button {
+  width: 100%;
+  padding: 0.6em 1.2em;
+  font-size: 0.9em;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.save-button {
+  background-color: #28a745; /* Green */
+}
+
+.save-button:hover {
+  background-color: #218838;
+}
+
+.cancel-button {
+  background-color: #6c757d; /* Gray */
+}
+
+.cancel-button:hover {
+  background-color: #5a6268;
+}
